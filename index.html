@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BigChange × 24-7 Electrical Services Yorkshire — Proposal</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+:root{--bc-dark:#1a1f36;--bc-blue:#0066FF;--bc-blue-light:#3d8bfd;--bc-cyan:#00C2CB;--bc-green:#00C853;--bc-orange:#FF6D00;--bc-red:#FF3D57;--bc-white:#fff;--bc-gray-50:#f7f8fc;--bc-gray-100:#eef0f6;--bc-gray-200:#d8dce8;--bc-gray-400:#9298b0;--bc-gray-600:#5c6180;--bc-gray-800:#2d3250;--bc-radius:16px;--bc-shadow:0 4px 24px rgba(0,0,0,.06);--bc-shadow-lg:0 12px 48px rgba(0,0,0,.1)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bc-gray-50);color:var(--bc-gray-800);line-height:1.65;-webkit-font-smoothing:antialiased}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.88);backdrop-filter:blur(20px);border-bottom:1px solid var(--bc-gray-100);transition:box-shadow .3s}.nav.scrolled{box-shadow:0 2px 20px rgba(0,0,0,.06)}.nav-inner{max-width:1140px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;justify-content:space-between}.nav-logo img{height:32px}.nav-links{display:flex;gap:28px}.nav-links a{font-size:13px;font-weight:600;color:var(--bc-gray-600);text-decoration:none;transition:color .2s}.nav-links a:hover{color:var(--bc-blue)}
+.hero{position:relative;min-height:520px;background:linear-gradient(135deg,var(--bc-dark) 0%,#0d1b3e 40%,#0a2e5c 100%);display:flex;align-items:center;justify-content:center;padding:140px 32px 80px;overflow:hidden}.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 20% 80%,rgba(0,194,203,.15) 0%,transparent 50%),radial-gradient(circle at 80% 20%,rgba(0,102,255,.12) 0%,transparent 50%)}.hero-grid{position:absolute;inset:0;opacity:.04;background-image:linear-gradient(rgba(255,255,255,.3) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.3) 1px,transparent 1px);background-size:60px 60px}.hero-content{position:relative;z-index:2;max-width:820px;text-align:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(0,194,203,.12);border:1px solid rgba(0,194,203,.25);border-radius:50px;padding:6px 18px;font-size:12px;font-weight:600;color:var(--bc-cyan);letter-spacing:.06em;text-transform:uppercase;margin-bottom:28px;animation:fadeInDown .6s ease-out}.hero-badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--bc-cyan);animation:pulse-dot 2s infinite}@keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(36px,5vw,56px);font-weight:400;color:var(--bc-white);line-height:1.15;margin-bottom:20px;animation:fadeInUp .7s ease-out .1s both}.hero h1 span{background:linear-gradient(135deg,var(--bc-cyan),var(--bc-blue-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent}.hero p{font-size:17px;color:rgba(255,255,255,.6);max-width:620px;margin:0 auto 36px;animation:fadeInUp .7s ease-out .25s both}
+.hero-stat-row{display:flex;justify-content:center;gap:48px;animation:fadeInUp .7s ease-out .4s both;flex-wrap:wrap}.hero-stat{text-align:center}.hero-stat .num{font-size:32px;font-weight:800;color:var(--bc-white)}.hero-stat .num em{font-style:normal;background:linear-gradient(135deg,var(--bc-cyan),var(--bc-green));-webkit-background-clip:text;-webkit-text-fill-color:transparent}.hero-stat .lbl{font-size:12px;font-weight:500;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.08em;margin-top:4px}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}@keyframes fadeInDown{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}
+.section{max-width:1140px;margin:0 auto;padding:80px 32px}.section-tag{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bc-blue);margin-bottom:12px}.section-tag::before{content:'';width:20px;height:2px;background:linear-gradient(90deg,var(--bc-blue),var(--bc-cyan));border-radius:2px}.section h2{font-family:'DM Serif Display',serif;font-size:clamp(28px,3.5vw,40px);font-weight:400;color:var(--bc-dark);line-height:1.2;margin-bottom:16px}.section .subtitle{font-size:16px;color:var(--bc-gray-600);max-width:680px;margin-bottom:48px}
+.exec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}.exec-card{background:var(--bc-white);border-radius:var(--bc-radius);padding:32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);transition:transform .3s,box-shadow .3s}.exec-card:hover{transform:translateY(-4px);box-shadow:var(--bc-shadow-lg)}.exec-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:20px}.exec-icon.blue{background:rgba(0,102,255,.08)}.exec-icon.cyan{background:rgba(0,194,203,.08)}.exec-icon.green{background:rgba(0,200,83,.08)}.exec-card h3{font-size:17px;font-weight:700;color:var(--bc-dark);margin-bottom:10px}.exec-card p{font-size:14px;color:var(--bc-gray-600)}
+.table-wrap{background:var(--bc-white);border-radius:var(--bc-radius);border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);overflow:hidden}.comp-table{width:100%;border-collapse:collapse}.comp-table thead th{padding:18px 24px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-align:left}.comp-table thead th:first-child{color:var(--bc-gray-400);background:var(--bc-gray-50)}.comp-table thead th:nth-child(2){color:var(--bc-red);background:rgba(255,61,87,.04)}.comp-table thead th:nth-child(3){color:var(--bc-green);background:rgba(0,200,83,.04)}.comp-table tbody td{padding:18px 24px;font-size:14px;border-top:1px solid var(--bc-gray-100);vertical-align:top}.comp-table tbody td:first-child{font-weight:600;color:var(--bc-dark);background:var(--bc-gray-50);width:190px}.comp-table tbody td:nth-child(2){color:var(--bc-gray-600);background:rgba(255,61,87,.015)}.comp-table tbody td:nth-child(3){color:var(--bc-gray-800);background:rgba(0,200,83,.015)}.tag-bad{display:inline-block;background:rgba(255,61,87,.08);color:var(--bc-red);font-size:11px;font-weight:600;padding:2px 8px;border-radius:4px;margin-right:4px}.tag-good{display:inline-block;background:rgba(0,200,83,.08);color:var(--bc-green);font-size:11px;font-weight:600;padding:2px 8px;border-radius:4px;margin-right:4px}
+.impact-banner{background:linear-gradient(135deg,var(--bc-dark) 0%,#0d1b3e 100%);border-radius:var(--bc-radius);padding:56px 48px;color:var(--bc-white);position:relative;overflow:hidden}.impact-banner::before{content:'';position:absolute;top:-50%;right:-20%;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(0,194,203,.1) 0%,transparent 70%)}.impact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px;position:relative;z-index:2}.impact-item h4{font-size:13px;font-weight:600;color:var(--bc-cyan);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}.impact-item p{font-size:14px;color:rgba(255,255,255,.65);line-height:1.7}.impact-item .big-num{font-size:44px;font-weight:800;background:linear-gradient(135deg,var(--bc-cyan),var(--bc-green));-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1;margin-bottom:8px}
+.roi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}.roi-card{background:var(--bc-white);border-radius:var(--bc-radius);padding:32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);text-align:center;transition:transform .3s}.roi-card:hover{transform:translateY(-4px)}.roi-value{font-size:40px;font-weight:800;margin-bottom:4px}.roi-value.blue{color:var(--bc-blue)}.roi-value.cyan{color:var(--bc-cyan)}.roi-value.green{color:var(--bc-green)}.roi-value.orange{color:var(--bc-orange)}.roi-label{font-size:14px;font-weight:600;color:var(--bc-dark);margin-bottom:8px}.roi-desc{font-size:13px;color:var(--bc-gray-400);line-height:1.5}
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}.case-card{background:var(--bc-white);border-radius:var(--bc-radius);overflow:hidden;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column}.case-card:hover{transform:translateY(-4px);box-shadow:var(--bc-shadow-lg)}.case-body{padding:24px}.case-body h4{font-size:16px;font-weight:700;color:var(--bc-dark);margin-bottom:6px}.case-body .case-sector{font-size:11px;font-weight:600;color:var(--bc-blue);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}.case-body p{font-size:13px;color:var(--bc-gray-600);line-height:1.6}
+.contact-section{background:linear-gradient(135deg,var(--bc-dark),#0d1b3e);border-radius:var(--bc-radius);padding:48px;display:flex;align-items:center;gap:40px;color:#fff}.contact-avatar{width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--bc-blue),var(--bc-cyan));display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;color:#fff;flex-shrink:0}.contact-info h3{font-size:22px;font-weight:700;margin-bottom:4px}.contact-role{font-size:14px;color:var(--bc-cyan);font-weight:600;margin-bottom:12px}.contact-details{display:flex;gap:24px;flex-wrap:wrap}.contact-details span{font-size:13px;color:rgba(255,255,255,.6)}.contact-details a{color:rgba(255,255,255,.8);text-decoration:none}.contact-details a:hover{color:var(--bc-cyan)}
+.footer{text-align:center;padding:40px 32px;font-size:12px;color:var(--bc-gray-400)}
+@media(max-width:768px){.nav-links{display:none}.hero{padding:120px 24px 60px}.hero-stat-row{gap:24px}.section{padding:48px 20px}.impact-banner{padding:36px 24px}.comp-table thead th,.comp-table tbody td{padding:12px 14px}.contact-section{flex-direction:column;text-align:center;padding:36px 24px}.contact-details{justify-content:center}}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease-out,transform .7s ease-out}.reveal.visible{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav"><div class="nav-inner"><div class="nav-logo"><img src="https://www.martinport.com/wp-content/uploads/2022/05/bigchange-logo.webp" alt="BigChange"/></div><div class="nav-links"><a href="#summary">Summary</a><a href="#heard">What We Heard</a><a href="#vs">vs JobLogic</a><a href="#impact">Impact</a><a href="#roi">Value</a><a href="#cases">Case Studies</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Tailored Proposal for 24-7 Electrical Services Yorkshire Ltd</div>
+    <h1>Transforming <span>24-7 Electrical</span> with BigChange</h1>
+    <p>An all-in-one platform built for electrical contractors who care about job profitability, customisation without extra fees, and UK-based support that picks up the phone.</p>
+    <div class="hero-stat-row">
+      <div class="hero-stat"><div class="num"><em>Leeds</em></div><div class="lbl">UK Support HQ</div></div>
+      <div class="hero-stat"><div class="num"><em>4.5★</em></div><div class="lbl">Capterra (270 reviews)</div></div>
+      <div class="hero-stat"><div class="num"><em>£0</em></div><div class="lbl">Per-Template Fees</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- EXEC SUMMARY -->
+<section class="section" id="summary">
+  <div class="reveal">
+    <div class="section-tag">Executive Summary</div>
+    <h2>The right fit for 24-7 Electrical — and for how Ben runs the business</h2>
+    <p class="subtitle">Moving off Clik is a forced decision. The real choice is between BigChange and JobLogic. Here's why BigChange is the better long-term partner for a Leeds-based electrical contractor serving commercial clients like Asda, Airbus and Liberty Leeds.</p>
+  </div>
+  <div class="exec-grid">
+    <div class="exec-card reveal">
+      <div class="exec-icon blue">📊</div>
+      <h3>Live Job Profitability, Built In</h3>
+      <p>Ben's headline metric. BigChange pulls labour rates, vehicle costs, parts and time into every job automatically — so profit per job shows live, not at month-end. See which jobs, customers and engineers carry margin, and which don't.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div class="exec-icon cyan">🛠️</div>
+      <h3>Build Your Own Worksheets &amp; SORs</h3>
+      <p>Full customisation in-house. Voids workflows, EICRs, commissioning sheets, landlord certs, CCTV handovers — build and amend as often as you like with no additional fees. SOR codes per client, per code book (6.1, 7.1, 8.1), with per-customer pricing.</p>
+    </div>
+    <div class="exec-card reveal">
+      <div class="exec-icon green">🇬🇧</div>
+      <h3>Leeds-Based UK Support</h3>
+      <p>BigChange is headquartered just up the road in Leeds. UK-based support team, no overseas call centres, no frustrating escalation paths. Engineers can even raise support from inside the app itself.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE HEARD -->
+<section class="section" id="heard">
+  <div class="reveal">
+    <div class="section-tag">What We Heard</div>
+    <h2>The requirements Ben raised — and how BigChange delivers on each</h2>
+    <p class="subtitle">Direct feedback from our conversations and the POC demo, paired with how BigChange handles each point.</p>
+  </div>
+  <div style="display:grid;gap:20px;" class="reveal">
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"One of the main things we use Clik for is tracking profit per job. We need to see total profit, total profit percentage, and work out why certain jobs didn't make money."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange delivers</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Job profitability dashboard is core to BigChange. Engineer rates, vehicle costs, parts and time all pull in automatically. See margin by job, customer, engineer, job type — both live and historic. Filter by month, quarter, year. Know which jobs and customers carry the business before month-end, not after.</p></div>
+    </div>
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"We need the same SOR code with different prices for different code books — a 6.1, a 7.1 and an 8.1. We work to different price lists for different clients."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange delivers</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Master SOR list with per-client price lists applied on top. Blanket uplifts or line-by-line custom pricing per customer. Same reference can carry different prices for different code books. Sets group related codes so engineers can add a batch with one click instead of searching line by line.</p></div>
+    </div>
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"We need the eight hours an engineer is paid for captured on the job — travel time and site time sitting as a cost against that job."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange delivers</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Native vehicle tracking feeds travel time and mileage into every job as a cost automatically. Combined with engineer hourly rates, you get a true picture of profit — labour + travel + parts — captured from the moment they leave the yard. Nothing manual, nothing missed.</p></div>
+    </div>
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"We need voids workflows that can handle variable numbers of assets — sometimes 3, sometimes 10, sometimes more — without rebuilding the form each time."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange delivers</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Build the voids task once — engineers add as many instances as they need on-site. Tick each one off as they complete it. Office sees exactly what's been done, what's outstanding and what's added on-site. Grouped multi-day jobs show day-by-day visibility across the whole project.</p></div>
+    </div>
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"Xero integration is non-negotiable."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange delivers</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Two-way Xero integration included as standard. Invoices flow from BigChange into Xero. Payments reconcile automatically. Customer records stay synced. No additional licence fee, no third-party connector to manage.</p></div>
+    </div>
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"We don't want to be nickel-and-dimed every time we need a worksheet amending or a new custom form."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange delivers</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Unlimited custom worksheets, built and amended in-house at zero extra cost. Change them next week, change them every month — no professional services fees. Your forms, your rules, your pace.</p></div>
+    </div>
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"We'd like an Uber-style customer experience where clients can see the engineer's ETA."</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange delivers</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Native vehicle tracking powers automated customer alerts with live ETA tracking links — branded to 24-7 Electrical. Big differentiator when quoting for commercial contracts with clients like Asda, Tesco or Airbus who expect professional service visibility.</p></div>
+    </div>
+
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:28px 32px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-red);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">🗣️ What you said</div><p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;font-style:italic;">"Can we automate the creation of a job sheet from an incoming email?"</p></div>
+      <div><div style="font-size:11px;font-weight:700;color:var(--bc-green);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;">✅ How BigChange delivers</div><p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;">Open API means email-to-job automation is fully possible. Multiple route options — from a Leeds-based partner (Build Concierge) to in-house setups using AI tools. BigChange is open, not locked down, so you're never stuck waiting on the vendor.</p></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- COMPARISON TABLE -->
+<section class="section" id="vs">
+  <div class="reveal">
+    <div class="section-tag">BigChange vs JobLogic</div>
+    <h2>Why BigChange wins the head-to-head</h2>
+    <p class="subtitle">Headline price isn't the whole story. When you count hidden fees, missing features and support quality, the picture looks very different. Independent reviews back this up.</p>
+  </div>
+  <div class="table-wrap reveal">
+    <table class="comp-table">
+      <thead><tr><th>Category</th><th>⚠️ JobLogic</th><th>✅ BigChange</th></tr></thead>
+      <tbody>
+        <tr><td>Capterra Rating</td><td><span class="tag-bad">4.4 ★</span> 89 reviews</td><td><span class="tag-good">4.5 ★</span> 270 reviews — 3× the volume, higher score</td></tr>
+        <tr><td>Customer Support Score</td><td><span class="tag-bad">4.5</span> (Software Advice)</td><td><span class="tag-good">4.6</span> UK-based Leeds HQ support. Same time zone, same accent, same city as 24-7 Electrical</td></tr>
+        <tr><td>Value for Money</td><td><span class="tag-bad">4.1</span> (Software Advice)</td><td><span class="tag-good">4.3</span> Higher rating, everything included upfront</td></tr>
+        <tr><td>Custom Worksheets</td><td><span class="tag-bad">£300–£500 per change</span> Professional services fees for amendments</td><td><span class="tag-good">Free, Unlimited</span> Build and amend in-house as often as you like, no extra cost</td></tr>
+        <tr><td>Vehicle Tracking</td><td><span class="tag-bad">Third-Party</span> Bolt-on integration, separate vendor relationship</td><td><span class="tag-good">Native &amp; Included</span> Built into the platform. Feeds travel cost into every job automatically</td></tr>
+        <tr><td>Job Costing &amp; Profit</td><td><span class="tag-bad">Available</span> Basic reporting — growing businesses often hit feature limits</td><td><span class="tag-good">Live Dashboard</span> Margin by job, customer, engineer. Real-time, not month-end</td></tr>
+        <tr><td>SOR Codes</td><td><span class="tag-bad">Less flexible</span> You said: "we can't choose codes for Liberty Leeds in Clik"</td><td><span class="tag-good">Full Flexibility</span> Same code, different prices per client or code book (6.1, 7.1, 8.1). Per-customer price lists built in</td></tr>
+        <tr><td>Xero Integration</td><td><span class="tag-bad">Available</span> Standard connection</td><td><span class="tag-good">Seamless, Two-Way</span> Included in base licence. Invoices, payments and customer records reconciled automatically</td></tr>
+        <tr><td>Scalability</td><td><span class="tag-bad">Limits as You Grow</span> Independent reviews flag scheduling &amp; automation limits for growing businesses</td><td><span class="tag-good">Built for Growth</span> 270 Capterra reviewers, businesses from 5 engineers to 500+. Scales without replatforming</td></tr>
+        <tr><td>API &amp; Customisation</td><td><span class="tag-bad">Limited</span> Less flexibility to integrate or automate outside the core product</td><td><span class="tag-good">Open API</span> Email-to-job automation, AI tools, custom dashboards — all possible without vendor lock-in</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div style="margin-top:32px;background:rgba(0,102,255,.05);border-left:4px solid var(--bc-blue);border-radius:8px;padding:24px 28px;" class="reveal">
+    <div style="font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bc-blue);margin-bottom:8px;">Independent Verification</div>
+    <p style="font-size:14px;color:var(--bc-gray-800);line-height:1.65;margin:0;">Ratings above pulled from <strong>Capterra</strong> and <strong>Software Advice</strong> — two of the largest independent business software review platforms. BigChange outperforms JobLogic on overall rating, customer support and value for money, with three times the review volume. This isn't marketing — it's verified user sentiment.</p>
+  </div>
+</section>
+
+<!-- IMPACT -->
+<section class="section" id="impact">
+  <div class="reveal">
+    <div class="section-tag">Transformation Impact</div>
+    <h2>What changes for 24-7 Electrical on Day 1</h2>
+    <p class="subtitle">Not theoretical benefits — real changes for the engineers, the office, and Ben's bottom line.</p>
+  </div>
+  <div class="impact-banner reveal">
+    <div class="impact-grid">
+      <div class="impact-item"><div class="big-num">Live</div><h4>Profit Per Job</h4><p>Labour, parts and travel auto-costed into every job. Ben's north star metric visible in real time, not at month-end.</p></div>
+      <div class="impact-item"><div class="big-num">1 System</div><h4>Clik + Certs + Tracking</h4><p>Everything that currently runs across Clik, certification software and vehicle tracking lives in one platform. Fewer licences, fewer moving parts, fewer vendors.</p></div>
+      <div class="impact-item"><div class="big-num">UK</div><h4>Support, In Leeds</h4><p>Same-city support team. No overseas escalations. Engineers can raise help directly from the app on site.</p></div>
+      <div class="impact-item"><div class="big-num">Auto</div><h4>Invoice Chase</h4><p>Automated payment reminders sent on a schedule you choose. Xero reconciles automatically. Cash flow accelerated with zero extra admin.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ROI / VALUE -->
+<section class="section" id="roi">
+  <div class="reveal">
+    <div class="section-tag">The Money Side</div>
+    <h2>Where BigChange pays back the premium</h2>
+    <p class="subtitle">BigChange sits slightly above JobLogic on sticker price. Here's where that gap closes — and where BigChange pulls ahead on real value delivered.</p>
+  </div>
+  <div class="roi-grid">
+    <div class="roi-card reveal"><div class="roi-value blue">£0</div><div class="roi-label">Per-Worksheet Fees</div><div class="roi-desc">JobLogic charges £300–£500 per amendment. Just 4 worksheet changes a year = £1,200–£2,000 back in 24-7 Electrical's pocket. Annually</div></div>
+    <div class="roi-card reveal"><div class="roi-value cyan">Native</div><div class="roi-label">Vehicle Tracking Included</div><div class="roi-desc">Not a third-party bolt-on. Worth £15–£25 per vehicle per month elsewhere. Included in BigChange's base licence, feeds travel cost into every job automatically</div></div>
+    <div class="roi-card reveal"><div class="roi-value green">+Margin</div><div class="roi-label">Live Job Profitability</div><div class="roi-desc">Spot loss-making jobs before they repeat. A 2% margin uplift on £500k revenue = £10k straight to the bottom line. The kind of insight Clik can't give you</div></div>
+    <div class="roi-card reveal"><div class="roi-value orange">Leeds</div><div class="roi-label">Same-City Support</div><div class="roi-desc">UK support team based in Leeds — no overseas call centres, no time zone frustrations. Escalations resolved by engineers a short drive from your office</div></div>
+  </div>
+
+  <!-- Job costing deep dive -->
+  <div style="margin-top:40px;background:var(--bc-white);border-radius:var(--bc-radius);padding:40px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:center;" class="reveal">
+    <div>
+      <div style="font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--bc-cyan);margin-bottom:12px;">The Feature That Pays for BigChange</div>
+      <div style="font-family:'DM Serif Display',serif;font-size:48px;line-height:1.1;background:linear-gradient(135deg,var(--bc-cyan),var(--bc-green));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px;">Live<br>job profit</div>
+      <div style="font-size:14px;font-weight:600;color:var(--bc-gray-800);">See margin as work happens, not three months later.</div>
+    </div>
+    <div>
+      <h3 style="font-size:20px;font-weight:700;color:var(--bc-dark);margin-bottom:12px;">The metric that defines whether the business is viable</h3>
+      <p style="font-size:14px;color:var(--bc-gray-600);line-height:1.7;margin-bottom:14px;">Every job in BigChange auto-calculates margin from engineer rates, vehicle tracking data, parts and SOR pricing. Real-time dashboards show profit per job, per customer, per engineer, per job type — filterable by month, quarter or year.</p>
+      <p style="font-size:14px;color:var(--bc-gray-600);line-height:1.7;"><strong style="color:var(--bc-dark);">This is the capability that lets Ben stop asking "did we make money last month?" and start asking "why did these 10 jobs lose money this week?"</strong> The kind of visibility Clik struggles with, JobLogic has but hits limits on, and BigChange delivers as a core module.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section class="section" id="cases">
+  <div class="reveal">
+    <div class="section-tag">Electrical &amp; Installation Companies Using BigChange</div>
+    <h2>Proven with businesses just like yours</h2>
+    <p class="subtitle">Three UK electrical and installation companies — all similar in size and structure to 24-7 Electrical — running on BigChange. Click through to read the full case studies.</p>
+  </div>
+  <div class="case-grid">
+
+    <a href="https://www.bigchange.com/success-stories/dssl-secures-greener-future-with-bigchange" target="_blank" rel="noopener" class="case-card reveal" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;">
+      <div style="width:100%;height:200px;overflow:hidden;background:#1a1f36;">
+        <img src="https://cdn.prod.website-files.com/652e90c1583f67a8de233f2d/6622546669003ea41a54d2df_1200pix_bigchange_dssl_01488.avif" alt="DSSL Group" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+      </div>
+      <div class="case-body">
+        <div class="case-sector">Electrical &amp; Security Installation</div>
+        <h4>DSSL Group — one system, every job</h4>
+        <p>Nationwide electrical and security installation firm. Replaced fragmented systems with BigChange — one platform for CRM, scheduling, native tracking, compliance and finance. Xero integration and real-time reporting at the core.</p>
+        <div style="margin-top:14px;font-size:12px;font-weight:600;color:var(--bc-blue);">Read case study →</div>
+      </div>
+    </a>
+
+    <a href="https://www.bigchange.com/success-stories/trustee-fire-and-security-boost-productivity-by-25-with-bigchange" target="_blank" rel="noopener" class="case-card reveal" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;">
+      <div style="width:100%;height:200px;overflow:hidden;background:#1a1f36;">
+        <img src="https://cdn.prod.website-files.com/652e90c1583f67a8de233f2d/67d93247035c12ce0ad5117f_Trustee.webp" alt="Trustee Fire and Security" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+      </div>
+      <div class="case-body">
+        <div class="case-sector">Fire &amp; Security Installation</div>
+        <h4>Trustee: +25% productivity</h4>
+        <p>Fire &amp; security installer serving commercial and residential clients. Switched from a mix of legacy tools to BigChange and drove a 25% productivity lift — more jobs completed with the same team, tighter compliance, faster invoicing.</p>
+        <div style="margin-top:14px;font-size:12px;font-weight:600;color:var(--bc-blue);">Read case study →</div>
+      </div>
+    </a>
+
+    <a href="https://www.bigchange.com/success-stories/cctv-monitoring-focuses-on-growth-with-bigchange-mobile-workforce-tech" target="_blank" rel="noopener" class="case-card reveal" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;">
+      <div style="width:100%;height:200px;overflow:hidden;background:#1a1f36;">
+        <img src="https://cdn.prod.website-files.com/652e90c1583f67a8de233f2d/67da74fcd6b84e1d81139257_CCTV.webp" alt="CCTV Monitoring" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+      </div>
+      <div class="case-body">
+        <div class="case-sector">CCTV &amp; Security Installation</div>
+        <h4>CCTV Monitoring focuses on growth</h4>
+        <p>One of the UK's fastest-growing construction site CCTV and security installers. Uses BigChange to manage installation teams, compliance documentation and real-time client reporting — scaling revenue without scaling admin headcount.</p>
+        <div style="margin-top:14px;font-size:12px;font-weight:600;color:var(--bc-blue);">Read case study →</div>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<!-- CONTACT / NEXT STEPS -->
+<section class="section" id="contact">
+  <div class="reveal">
+    <div class="section-tag">Your Account Team</div>
+    <h2>What happens next</h2>
+    <p class="subtitle">This proposal sets out why BigChange is the better long-term partner for 24-7 Electrical. The next step is getting the commercials in front of Ben so he can put it side by side with JobLogic.</p>
+  </div>
+
+  <div style="margin-bottom:40px;" class="reveal">
+    <div style="background:var(--bc-white);border-radius:var(--bc-radius);padding:40px;border:1px solid var(--bc-gray-100);box-shadow:var(--bc-shadow);position:relative;overflow:hidden;max-width:720px;margin:0 auto;">
+      <div style="position:absolute;top:0;left:0;width:4px;height:100%;background:linear-gradient(180deg,var(--bc-blue),var(--bc-cyan));border-radius:4px 0 0 4px;"></div>
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
+        <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--bc-blue),var(--bc-cyan));color:white;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;">→</div>
+        <span style="font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--bc-blue);">Next Step</span>
+      </div>
+      <h3 style="font-size:20px;font-weight:700;color:var(--bc-dark);margin-bottom:12px;">Commercial proposal — side by side with JobLogic</h3>
+      <p style="font-size:14px;color:var(--bc-gray-600);line-height:1.65;">Once Ben has seen both demos, we'll send formal commercials across so the pricing sits next to JobLogic's quote. Two Leeds businesses working together — we want to make this work. Any questions that come out of the JobLogic demo, send them our way and we'll answer them straight.</p>
+    </div>
+  </div>
+
+  <div class="contact-section reveal">
+    <div class="contact-avatar">MF</div>
+    <div class="contact-info">
+      <h3>Matthew Fryer</h3>
+      <div class="contact-role">Account Executive — BigChange</div>
+      <div class="contact-details">
+        <span>📧 <a href="mailto:matthew.fryer@bigchange.com">matthew.fryer@bigchange.com</a></span>
+        <span>📞 <a href="tel:+447951081056">07951 081 056</a></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="footer"><img src="https://www.martinport.com/wp-content/uploads/2022/05/bigchange-logo.webp" alt="BigChange" style="height:24px;opacity:.4;margin-bottom:12px;"/><br>This proposal was prepared exclusively for 24-7 Electrical Services Yorkshire Ltd. Confidential.</div>
+
+<script>
+const observer=new IntersectionObserver(e=>{e.forEach((e,i)=>{e.isIntersecting&&(setTimeout(()=>e.target.classList.add('visible'),i*80),observer.unobserve(e.target))})},{threshold:.15});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e));
+window.addEventListener('scroll',()=>{document.getElementById('nav').classList.toggle('scrolled',window.scrollY>20)});
+</script>
+</body>
+</html>
